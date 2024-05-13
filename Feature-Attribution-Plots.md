@@ -41,12 +41,13 @@ To avoid having to open every feature attribution layer we compile all the layer
 5. When you are done with the plotting tool choose another map tool (eg. pan map) and close the **Feature Attribution Plotter** window.
 
 # Options
-- Sort Values Checkbox 
-**Checked: **This will sort the attributions scores by magnitude, so the order of variables will by dynamic
-**Unchecked:** The order of variables will stay constant in the plot
 
-- Remove weak contributors
-**Checked: ** values between -0.005 and 0.005 will be dropped (Keeps the plot from getting very clustered if there are numerous layers)
-**Unchecked:** values from all attribution layers will be plotted
+### Sort Values Checkbox 
+- **Checked:** This will sort the attributions scores by magnitude, so the order of variables will by dynamic.
+- **Unchecked:** The order of variables will stay constant in the plot.
+
+### Remove weak contributors
+- **Checked:** values between -0.005 and 0.005 will be dropped (Keeps the plot from getting very clustered if there are numerous layers).
+- **Unchecked:** values from all attribution layers will be plotted.
 
 
